@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🔭 Working on AI & Data Science projects<br>🌱 Learning Machine Learning, Cloud Computing & Analytics<br>👯 Open to collaborating on AI, Data Science & Open Source projects<br>💬 Ask me about Python, Data Analysis and AI basics<br>⚡ Fun fact: I enjoy K-Dramas and can spend hours exploring new technologies
 
 
